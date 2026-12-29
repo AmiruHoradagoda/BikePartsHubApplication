@@ -20,7 +20,7 @@ export class CategoriesSectionComponent {
       description:
         'Chains, sprockets, drive belts, and transmission components',
       imageUrl:
-        'https://firebasestorage.googleapis.com/v0/b/bikepartshubapp.appspot.com/o/coil%20pack.jpeg?alt=media&token=f4613d61-64cf-4b23-ac25-02f22dbea17f',
+        'https://my-files-amiru.s3.us-east-1.amazonaws.com/bike-parts-hub/product-images/chain_kit_SCO.jpeg',
       delay: 'delay-100',
       navLink: '/products?category=PARTS',
     },
@@ -28,7 +28,7 @@ export class CategoriesSectionComponent {
       title: 'Body Parts',
       description: 'Premium motorcycle body panels, fairings, and accessories',
       imageUrl:
-        'https://firebasestorage.googleapis.com/v0/b/bikepartshubapp.appspot.com/o/V3-left%20tank%20cover-black.jpg?alt=media&token=888c751c-2e1c-47ec-828a-00c83c7b8511',
+        'https://my-files-amiru.s3.us-east-1.amazonaws.com/bike-parts-hub/product-images/V3-left_tank_cover-black.jpg',
       delay: 'delay-100',
       navLink: '/products?category=BODY_PARTS',
     },
@@ -36,7 +36,7 @@ export class CategoriesSectionComponent {
       title: 'Engine Oil',
       description: 'High-quality synthetic and conventional motor oils',
       imageUrl:
-        'https://firebasestorage.googleapis.com/v0/b/bikepartshubapp.appspot.com/o/20w%2040%20castrol.jpeg?alt=media&token=3031c4a2-7ead-4951-9188-6edbee01e56a',
+        'https://my-files-amiru.s3.us-east-1.amazonaws.com/bike-parts-hub/product-images/20w_49_motul.jpeg',
       delay: 'delay-200',
       navLink: '/products?category=ENGINE_OIL',
     },
